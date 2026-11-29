@@ -2,9 +2,11 @@
 
 Use my personal engineering reference repository:
 
-https://github.com/FloMiami/Uber-Engineering-Methods.
+https://github.com/alexandro-soto/Battle-Tested-Engineering-
 
-Read README.md, AGENTS.md, project-assessment.md, and the individual engineering methods (including Environment as constraint and the strengthened verification / closed-loop guidance).
+**First read USAGE.md** so you understand the correct workflow.
+
+Then read README.md, AGENTS.md, project-assessment.md, and the relevant engineering methods (especially Environment as constraint, Automated verification, Closed-loop improvement, and Friction reporting).
 
 Evaluate these practices against our current project architecture, engineering standards, development workflow, and project maturity.
 
