@@ -1,10 +1,40 @@
-# Uber Engineering Methods
+# Battle-Tested Engineering Methods
 
-Unofficial, vendor-neutral AI-native engineering reference library inspired by Uber engineering articles, practical discussions, and complementary ideas from high-velocity agent environments (including Lauren Tan / poteto’s work on Grok Bot). These are advisory methods, not mandatory rules or official documentation. Company-approved standards and project requirements take precedence.
+Unofficial, vendor-neutral AI-native engineering reference library.  
+Inspired by practical high-velocity agent work (including Lauren Tan / poteto’s approach) and earlier Uber engineering writing.
+
+These are **advisory methods**, not mandatory rules.  
+Company standards and project requirements always take precedence.
+
+---
+
+## How to use this library
+
+**Do not** just give an agent this repo + a project and say “build.”
+
+The correct workflow is:
+
+1. Give the agent **this library** and the **target project**
+2. Force it to run an **assessment first**
+3. You review the assessment
+4. You approve specific methods or small pilots only
+
+Full instructions and copy-paste prompts are here:
+
+### → [USAGE.md](USAGE.md)
+
+It covers both cases clearly:
+
+- **A. Project already underway** — assess first, minimize disruption, pilot only high-ROI gaps
+- **B. Fresh project** — establish a strong foundation early (Environment as constraint + Verification first)
+
+---
 
 ## Start here
 
-Read [project assessment](project-assessment.md) to evaluate a project before adopting methods. Provide agents access to the project and company context repositories as appropriate. Use only relevant methods.
+- New to the library? Read [USAGE.md](USAGE.md)
+- Running an assessment? Use [project-assessment.md](project-assessment.md)
+- Looking for individual practices? See the methods below
 
 ## Methods
 
